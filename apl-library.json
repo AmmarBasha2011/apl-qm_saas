@@ -1,0 +1,20 @@
+{
+  "name": "qm_saas",
+  "package": "qm-saas",
+  "version": "1.0.0",
+  "title": "مكتبة qm_saas — مكتبة qm_saas للغة APL للغة APL",
+  "description": "مكتبة qm_saas للغة APL. كلمات عربية للغة APL تلف حزمة qm_saas.",
+  "entry": "qm_saas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qm-saas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qm_saas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qm_saas"
+}
